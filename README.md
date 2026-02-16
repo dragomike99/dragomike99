@@ -1,4 +1,4 @@
-# Hi, I'm Miguel Ponce Galindo 👋
+# Hi, I'm Miguel Galindo 👋
 
 ### 🚀 Computer Engineering & Physics Student | Filmmaker & Video Editor
 
